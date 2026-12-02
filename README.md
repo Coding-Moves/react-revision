@@ -120,10 +120,11 @@ npm run dev
 Open the local address printed by Vite. Use `npm run lint` to check the current
 source and `npm run build` to type-check and create a production build.
 
-The project currently declares React 19 and modern Node tooling in
-`package.json`; use a current supported Node LTS release. A later lesson may
-introduce a dependency only when its code is actually added—topics listed in
-the roadmap are not a guarantee that they are available today.
+The project currently declares React 19 and Vite 8. Vite 8 requires Node
+`^20.19.0 || >=22.12.0`; use one of those supported Node versions before
+installing dependencies. A later lesson may introduce a dependency only when
+its code is actually added—topics listed in the roadmap are not a guarantee
+that they are available today.
 
 ---
 
