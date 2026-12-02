@@ -1,8 +1,8 @@
 # 30-Day React Revision
 
-A structured, hands-on revision of React — from core fundamentals to a deployed full-stack application.
+A structured, hands-on revision of React — from core fundamentals toward a planned full-stack application.
 
-Twenty days re-covering every hook, pattern, and API through small daily build exercises, followed by a ten-day capstone: designing, building, and shipping a real full-stack app to production.
+Twenty planned days of daily build exercises, followed by a ten-day capstone plan. The repository currently contains Days 1–3; the progress checklist below is the source of truth for the rest.
 
 > This repo holds the **daily practice code (Days 1–20)**. The capstone full-stack project lives in its **own repo** — see [Capstone Project](#capstone-project--focus-days-2130) below.
 
@@ -108,13 +108,23 @@ react-revision/
 
 ## Running the Exercises
 
-Each day folder is self-contained. To run one:
+This repository is one Vite + React + TypeScript application. The currently
+published day components are selected from the root app, so install and run it
+from the repository root:
 
 ```bash
-cd day-03-usestate
 npm install
 npm run dev
 ```
+
+Open the local address printed by Vite. Use `npm run lint` to check the current
+source and `npm run build` to type-check and create a production build.
+
+The project currently declares React 19 and Vite 8. Vite 8 requires Node
+`^20.19.0 || >=22.12.0`; use one of those supported Node versions before
+installing dependencies. A later lesson may introduce a dependency only when
+its code is actually added—topics listed in the roadmap are not a guarantee
+that they are available today.
 
 ---
 
